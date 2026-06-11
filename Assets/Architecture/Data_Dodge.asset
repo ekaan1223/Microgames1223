@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 52460d86b5ef5254cbd8bf8b6aeb152c, type: 3}
+  m_Name: Data_Dodge
+  m_EditorClassIdentifier: Assembly-CSharp::MicrogameData
+  sceneName: Microgame_Dodge
+  commandPrompt: A/D
+  isWinByDefault: 1
+  timeLimit: 5
+  winMessage: THAT WAS CLOSE!
+  backgroundMusic: {fileID: 8300000, guid: 512bfaa35c0a2c24f9f7ebbf897e8d4d, type: 3}
